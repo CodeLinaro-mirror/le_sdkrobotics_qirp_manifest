@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org" name="clo" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/QIRP.SDK.2.0.r1"/>
+  <project name="clo/le/meta-qti-psdk-core" path="workspace/poky/meta-qti-psdk-core" revision="aeedd76650426d2898bcd5978a69f74565ce66c9" upstream="refs/heads/product-sdk-core.lnx.2.0.r1-rel">
+    <copyfile dest="product_sdk_build.py" src="scripts/product_sdk_build.py"/>
+  </project>
+  <project name="clo/le/meta-qti-qirp" path="workspace/poky/meta-qti-qirp" revision="6f6ecae0984e53a3fcbc4cdb271bcae266207c3a" upstream="refs/heads/qirp.lnx.2.0.r1-rel"/>
+  <project name="clo/le/qirp-oss" path="workspace/src/vendor/qcom/opensource/qirp-oss" revision="105e276f3152582645de28cae80594ee089a0d49" upstream="refs/heads/qirp.lnx.2.0.r1-rel"/>
+</manifest>
